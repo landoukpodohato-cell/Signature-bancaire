@@ -32,7 +32,7 @@ function calculer(){
     restant = Math.max(0, restant - capital);
     const ligne = {mois, mensualite: Math.round(mensualite), interets: Math.round(interets), capital: Math.round(capital), restantDu: Math.round(restant)};
     tableau.push(ligne);
-    html += <tr><td>${mois}</td><td>${format(ligne.mensualite)}</td><td>${format(ligne.interets)}</td><td>${format(ligne.capital)}</td><td>${format(ligne.restantDu)}</td></tr>;
+    html += `<tr><td>${mois}</td><td>${format(ligne.mensualite)}</td><td>${format(ligne.interets)}</td><td>${format(ligne.capital)}</td><td>${format(ligne.restantDu)}</td></tr>`;
   }
   contratActuel = {
     id: 'CTR-' + Date.now(), client: $('nom').value.trim(), telephone: $('telephone').value.trim(),
@@ -70,7 +70,7 @@ async function signer(){
 
 async function verifier(fraude){
   if(!contratSigne || !cles) return alert('Signe d’abord le contrat.');
-const copie = JSON.parse(JSON.stringify(contratSigne));
+  const copie = JSON.parse(JSON.stringify(contratSigne));
   if(fraude) copie.montant = 5000000;
   const texte = JSON.stringify(copie);
   const sig = Uint8Array.from(atob(signatureB64), c => c.charCodeAt(0));
