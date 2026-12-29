@@ -93,3 +93,15 @@ function exporter(){
 
 calculer();
 $('journal').textContent = journal.join('\n');
+function voirPin(){
+  const pin = document.getElementById('pin');
+  const oeil = document.getElementById('oeil');
+  if(pin.type === 'password'){
+    pin.type = 'text';
+    oeil.textContent = '🙈';
+  } else {
+    pin.type = 'password';
+    oeil.textContent = '👁';
+  }
+  pin.focus();
+}
