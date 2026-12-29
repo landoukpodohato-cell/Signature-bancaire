@@ -98,7 +98,7 @@ function voirPin(){
   const oeil = document.getElementById('oeil');
   if(pin.type === 'password'){
     pin.type = 'text';
-    oeil.textContent = '🙈';
+    oeil.textContent = ' ';
   } else {
     pin.type = 'password';
     oeil.textContent = '👁';
