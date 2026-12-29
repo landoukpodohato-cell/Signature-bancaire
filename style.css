@@ -1,0 +1,18 @@
+body{font-family:Arial,sans-serif;background:#eef2f8;margin:0;color:#1f2937}
+header{background:#0b2a6b;color:white;padding:22px}
+header h1{margin:0}
+main{display:grid;grid-template-columns:1fr 1.35fr;gap:20px;padding:20px;max-width:1180px;margin:auto}
+.carte{background:white;border-radius:16px;padding:22px;box-shadow:0 4px 18px rgba(0,0,0,.07)}
+label{display:block;margin-top:13px;font-weight:bold}
+input{width:100%;padding:12px;margin-top:6px;border:1px solid #cbd5e1;border-radius:10px;box-sizing:border-box}
+button{width:100%;margin-top:12px;padding:14px;border:0;border-radius:12px;background:#0b2a6b;color:white;font-weight:bold;cursor:pointer}
+button.vert{background:#12805c} button.rouge{background:#d92d20} button.secondaire{background:#475569}
+#erreur{color:#d92d20;font-weight:bold;min-height:20px}
+#resultat{font-size:18px;font-weight:bold}
+.ok{color:#12805c}.ko{color:#d92d20}
+.tableau{max-height:360px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px;border-bottom:1px solid #e5e7eb;text-align:right}
+th{background:#eaf0ff}
+pre{background:#111827;color:#d1fae5;padding:14px;border-radius:12px;white-space:pre-wrap;word-break:break-all;font-size:13px;max-height:260px;overflow:auto}
+@media(max-width:850px){main{grid-template-columns:1fr}}
